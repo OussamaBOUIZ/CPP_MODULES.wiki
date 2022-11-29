@@ -1,0 +1,2 @@
+## Writing to Output Stream
+In C++, to write a value to the standard output we use a combination of the `std::cout` and the `<<` (output operator). The output operator behave like an arithmetic operator, which has the `std::cout` as its left-hand operand and the value we want to write as its right-hand operand, this expression or let's operation will always have the left-hand operand as its **result**. 
