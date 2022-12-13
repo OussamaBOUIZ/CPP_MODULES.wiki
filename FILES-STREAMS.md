@@ -1,2 +1,2 @@
-#Files Streams
+# Files Streams
 In C++, the management of files is done through the presence of a set of standard objects so-called streams. For instance, the fstream object existing in the `<fstream>` header. After instantiating an object of type _fstream_ we can associate to it a given file and manage it using the set of member functions available for files manipulation.
