@@ -26,5 +26,8 @@ Derived class objects have inherited members, but they cannot initialized them i
 ### Questions : 
 * How a derived class inherits the copy constructor and the copy assignment operator ?
 * Why does the Destroying of objects is done in a reverse way compared to the constructing ?
+
+Well, the derived class objects are usually depending on data contained in the base class object, so it'll be safe to destroy the derived class object first, then the base class first.
+
 <!-- page 628 -->
 
