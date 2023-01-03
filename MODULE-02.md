@@ -20,6 +20,17 @@ One of those lines of code that requires the creation of copy, the following:
 Just by playing around with some cpp code we can observe, that: 
 If we have declared a copy constructor inside our class, and we don't define it, a case of the ones above yields a compilation error telling that `Undefined Refrence to [copy constructor prototype]`. When in fact, the absence of a declared copy constructor will compile flawlessly. The thing is that the compiler will synthesize a **Default Copy Constructor**. 
 
+We would like to mention that is observed, is that when we assign an object to another object there's two scenarios to keep in mind :
+* We assign at the creation phase, in this case we still don't have the object so we should first create it. This creation requires a constructor. So instead of calling the assignment operator, the **copy constructor** get called.
+```A obj1;
+
+	A obj2 = obj1;
+```
+* We already have an object created, and we assign to it another object. In this cast the assignment operator is called, as the object is already constructed.
+	A	obj1, obj2;
+
+	obj1 = obj2;
+
 A call to the copy constructor will always have place, when the creation of copy has place. But we distinguish some different cases here:
 ### The absence of a defined copy constructor:
 There'll be a call to the default copy constructor, which will give birth of a shallow copy. This copying procedure will be flawed, for instance in the presence of a dynamic allocation of memory, just the pointers get copied and not their emplacement in the memory, the first issue to care about is the occurence of a *double free* while destroying the object.
