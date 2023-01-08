@@ -13,7 +13,7 @@ Raising an exception ceases the current function and alters the driving wheel to
 Nevertheless, we should bear in mind that this approach interuppt the normal flow. The control shifting on our program may affects its functionality badly, Mostly, omitting part of the
 program implies that some data are left in an invalid or incomplete states or even a memory loss. This issue leads us, to mention the *Exception safe* form of coding, an approach that manages to keep our system tidy. This form is indisputably hard and complicated to follow.
 
-### Module Discoveries :
+# Module Discoveries :
 * What is circular dependency ? 
 A **Circular Dependency** occurs when two or more classes rely on each other in their definitions, This issue could simply be fixed by a **Forward Declaration** something that looks like this:
 ```cpp
